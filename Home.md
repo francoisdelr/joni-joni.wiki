@@ -1,1 +1,0 @@
-For laser cutting 10mm wood panels (MDF, plywood etc.) or plexiglas if you feel like it!
